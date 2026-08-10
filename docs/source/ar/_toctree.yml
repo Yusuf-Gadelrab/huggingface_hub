@@ -1,0 +1,6 @@
+- title: 'ابدأ'
+  sections:
+    - local: quick-start
+      title: البدء السريع
+    - local: installation
+      title: التثبيت
